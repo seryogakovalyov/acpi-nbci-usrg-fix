@@ -1,0 +1,20 @@
+--- original/dsdt.dsl
++++ patched/dsdt.dsl
+@@ -18,7 +18,7 @@
+  *     Compiler ID      "INTL"
+  *     Compiler Version 0x20200717 (538969879)
+  */
+-DefinitionBlock ("", "DSDT", 2, "ALASKA", "A M I ", 0x01072009)
++DefinitionBlock ("", "DSDT", 2, "ALASKA", "A M I ", 0x0107200A)
+ {
+     External (_GPE.AL6F, MethodObj)    // 0 Arguments
+     External (_GPE.SL61, MethodObj)    // 0 Arguments
+@@ -132721,6 +132721,8 @@
+                                 Return (NBSH) /* \_SB_.PC00.PEG1.PEGP._DSM.NBSH */
+                             }
+                         }
++
++                        Return (Buffer (0x04) { 0x03, 0x00, 0x00, 0x80 })
+                     }
+                     Else
+                     {
