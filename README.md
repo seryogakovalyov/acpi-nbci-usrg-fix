@@ -69,3 +69,7 @@ On the verified boot, Linux reported OEM Revision `0107200A`, the active DSDT ma
 ## Credits
 
 This work was developed jointly by Sergey and OpenAI Codex. Sergey supplied the firmware dumps, provided access to the test machine, and performed the boot tests. Codex traced the AML control flow, prepared the patch, ran the offline regression checks, and documented the results.
+
+## License
+
+The original patch changes and documentation are available under the [MIT License](LICENSE). Firmware-derived ASL shown as context in the patch remains subject to its original terms.
